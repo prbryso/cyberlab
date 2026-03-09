@@ -1,0 +1,90 @@
+#!/bin/bash
+
+echo "Creating Cyber Lab Flutter project structure..."
+
+# Core
+mkdir -p lib/core/{routing,errors,constants,extensions,state}
+
+# Data
+mkdir -p lib/data/{models,repositories,mock}
+
+# Services
+mkdir -p lib/services/{password_cracking,encryption,phishing,analytics}
+
+# Theme
+mkdir -p lib/theme
+
+# UI
+mkdir -p lib/ui/{components,layout,screens,widgets}
+
+# Modules
+mkdir -p lib/modules/password_cracking/{ui,logic,data,widgets}
+mkdir -p lib/modules/encryption_explorer/{ui,logic,data,widgets}
+mkdir -p lib/modules/phishing_detective/{ui,logic,data,widgets}
+
+# Assets
+mkdir -p assets/{images,icons,illustrations,mock_data}
+
+# Test
+mkdir -p test
+
+echo "Done! Cyber Lab structure created."
+
+
+#!/bin/bash
+
+touch lib/main.dart
+
+# Theme files
+touch lib/theme/{colors.dart,typography.dart,spacing.dart,theme.dart}
+
+# Core routing
+touch lib/core/routing/app_router.dart
+
+# Example model
+touch lib/data/models/user_model.dart
+
+# Example service
+touch lib/services/analytics/analytics_service.dart
+
+# UI placeholders
+touch lib/ui/screens/home_screen.dart
+touch lib/ui/components/button.dart
+touch lib/ui/layout/app_scaffold.dart
+
+# Module placeholders
+touch lib/modules/password_cracking/ui/password_screen.dart
+touch lib/modules/encryption_explorer/ui/encryption_screen.dart
+touch lib/modules/phishing_detective/ui/phishing_screen.dart
+
+echo "Placeholder Dart files created."	
+
+# Cyber Lab — Flutter Architecture (Option B)
+
+This project uses a scalable, enterprise-grade modular architecture designed for long-term growth.
+
+## Core Principles
+- Feature modules are isolated but share common UI and theme.
+- All shared logic lives in /core and /services.
+- UI components follow a consistent design system.
+- Modules contain their own UI, logic, data, and widgets.
+
+## Folder Overview
+- lib/core ? routing, errors, constants, extensions
+- lib/data ? models, repositories, mock data
+- lib/services ? simulation engines and analytics
+- lib/theme ? colors, typography, spacing, theme
+- lib/ui ? shared screens, components, layout
+- lib/modules ? feature modules (Password Cracking, Encryption Explorer, Phishing Detective)
+- assets ? images, icons, illustrations, mock data
+
+## Scripts
+- setup_cyber_lab.sh ? creates folder structure
+- create_placeholders.sh ? creates placeholder Dart files
+
+## Next Steps
+1. Implement theme system
+2. Build shared UI components
+3. Implement module UIs
+4. Add simulation engines
+5. Connect routing
